@@ -1,68 +1,23 @@
-:root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
+:root{--vscode-bg:#1e1e1e;--vscode-side:#252526;--vscode-border:#2b2b2b;--vscode-accent:#0e639c;--vscode-text:#d4d4d4}
+*{box-sizing:border-box}
+html,body,#root{height:100%;margin:0}
+body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--vscode-bg); color:var(--vscode-text)}
+.app-shell{display:flex;flex-direction:column;height:100vh}
+.editor-area{display:flex;flex:1;overflow:hidden}
+.activitybar{width:48px;background:var(--vscode-side);display:flex;flex-direction:column;align-items:center;padding-top:8px;border-right:1px solid var(--vscode-border)}
+.sidebar{width:240px;background:var(--vscode-side);border-right:1px solid var(--vscode-border);padding:8px;color:var(--vscode-text);overflow:auto}
+.main-columns{display:flex;flex:1;flex-direction:column;min-width:0}
+.top-tabs{height:36px;background:#1f1f1f;border-bottom:1px solid var(--vscode-border);display:flex;align-items:center;padding:0 8px}
+.editor-and-preview{display:flex;flex:1;min-height:0}
+.editor-panel{flex:1;border-right:1px solid var(--vscode-border);min-width:0;display:flex;flex-direction:column}
+.preview-panel{width:420px;background:#fff;min-width:320px}
+.terminal{height:160px;background:#000;color:#0f0;font-family:monospace;padding:8px;overflow:auto;border-top:1px solid var(--vscode-border)}
+.statusbar{height:24px;background:var(--vscode-accent);color:white;display:flex;align-items:center;padding:0 10px;font-size:12px}
+.tab{padding:6px 10px;margin-right:6px;background:transparent;color:var(--vscode-text);border-radius:4px}
+.tab.active{background:#2a2d2e}
+.file-item{padding:6px 8px;border-radius:4px;cursor:pointer}
+.file-item:hover{background:#333}
 
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
-}
-
-body {
-  margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
-}
-
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
-}
-
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
-}
+/* Monaco editor container should fill its panel */
+.monaco-wrapper{flex:1;min-height:0}
